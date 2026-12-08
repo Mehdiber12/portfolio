@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mehdi Mekki Berrada Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, precise, an engineer explaining his own work
+   IDEA: a technical drawing sheet with a title block
+   PICTURE: line schematic of the coaxial nozzle making droplets
+   COLOUR and TYPE: white sheet, ink black, blue line #0a5cff, amber accent, Figtree
+   LAYOUT: header band with picture, then one section per project, design / DFM / validation columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#e9edf2);--mute:light-dark(#4a5260,#a6b0bd);--line:light-dark(#d9dee5,#2a313b);--blue:#0a5cff;--amber:#ffb400;--panel:light-dark(#f3f6fa,#161b22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}h3{font-size:17px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{border-bottom:3px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.lead{font-size:19px;color:var(--mute);margin-top:16px}
+.tb{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink)}
+.tb div{padding:10px 12px;border-right:1px solid var(--ink);font-size:14px}.tb div:last-child{border-right:0}
+.tb b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.pic{min-height:320px;position:relative}.pic svg{width:100%;height:100%;max-height:380px}
+.nav{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px}
+.nav a{color:var(--blue);font-weight:600;text-decoration:none;border-bottom:2px solid var(--blue);padding:6px 0}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.pic{min-height:240px}}
+@media(max-width:520px){.tb{grid-template-columns:1fr}.tb div{border-right:0;border-bottom:1px solid var(--ink)}.tb div:last-child{border-bottom:0}}
+.drip{animation:fall 2.4s linear infinite}.drip.b{animation-delay:.8s}.drip.c{animation-delay:1.6s}
+@keyframes fall{from{transform:translateY(0);opacity:1}to{transform:translateY(120px);opacity:0}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<div>
+<h1>Mehdi Mekki Berrada, engineering portfolio</h1>
+<p class="lead">Three projects where I designed a part or a machine, made it, found what was wrong with it and fixed it. MSc in Microengineering, EPFL.</p>
+<div class="tb">
+<div><b>Projects</b>3 case studies</div>
+<div><b>Tools</b>Fusion 360, CATIA V5, SolidWorks, Python</div>
+<div><b>Contact</b>mehdi.mekkiberrada1@gmail.com</div>
+</div>
+<nav class="nav"><a href="#thesis">1. Droplet printing test bench</a><a href="#actival">2. Medical device fixtures and parts</a><a href="#chair">3. Elevating chair</a></nav>
+</div>
+<div class="pic" aria-label="Schematic of a coaxial nozzle: resin flows in the centre, gas flows around it and shears off droplets that are cured by UV light">
+<svg viewBox="0 0 400 360" role="img">
+<g fill="none" stroke="currentColor" stroke-width="2.2">
+<path d="M150 20 V150 L180 200 H220 L250 150 V20"/>
+<path d="M185 20 V170 L195 196 H205 L215 170 V20" stroke="#0a5cff"/>
+</g>
+<g stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" fill="none" opacity=".6">
+<path d="M165 40 V140"/><path d="M235 40 V140"/>
+</g>
+<text x="262" y="60" font-size="13" fill="currentColor">gas (N2)</text>
+<text x="96" y="60" font-size="13" fill="#0a5cff">resin</text>
+<path d="M125 64 L184 80" stroke="#0a5cff" stroke-width="1.2"/>
+<path d="M258 64 L240 80" stroke="currentColor" stroke-width="1.2"/>
+<g fill="#0a5cff"><circle class="drip" cx="200" cy="222" r="9"/><circle class="drip b" cx="200" cy="222" r="9"/><circle class="drip c" cx="200" cy="222" r="9"/></g>
+<g stroke="#ffb400" stroke-width="3"><path d="M330 250 L240 280"/><path d="M330 270 L240 292"/><path d="M330 290 L240 304"/></g>
+<text x="300" y="320" font-size="13" fill="currentColor">UV cure in flight</text>
+<path d="M20 340 H380" stroke="currentColor" stroke-width="1"/>
+<text x="20" y="356" font-size="12" fill="currentColor" opacity=".7">Coaxial nozzle, schematic, not to scale</text>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.proj{border-bottom:1px solid var(--line)}
+.meta{color:var(--mute);margin:8px 0 18px;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.card{background:var(--panel);padding:18px 18px 8px;border-top:3px solid var(--ink)}
+.card ul{margin:0;padding-left:18px}.card li{margin-bottom:8px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 28px;margin:6px 0 4px}
+.figs div{font-size:14px;color:var(--mute)}.figs strong{display:block;font-size:26px;color:var(--ink);font-weight:800;white-space:nowrap}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+</style>
+
+<section class="band proj" id="thesis">
+<div class="wrap">
+<h2>1. A test bench for a printing process that did not exist</h2>
+<p class="meta">Master's thesis, Laboratory of Microsystems (LMIS1), EPFL, 2026</p>
+<p>The goal was a new additive manufacturing process: resin droplets are sheared off a coaxial nozzle by a gas flow and cured by UV light while they fall. Nothing was built when I started. The process had reliability and reproducibility problems, so my real task was to make it as reliable as possible, and the test bench was how I judged whether the machine being built would be.</p>
+<div class="figs">
+<div><strong>~100</strong>tests</div>
+<div><strong>~1,000</strong>droplets measured</div>
+<div><strong>200 to 600 µm</strong>droplet size</div>
+<div><strong>8%</strong>size variation (CV)</div>
+</div>
+<div class="cols">
+<div class="card"><h3>Design logic and materials</h3><ul>
+<li>Coaxial nozzle 3D-printed rather than machined, so I could change its geometry in days.</li>
+<li>Bench built around a pressure controller, a gas flow sensor and a syringe pump, with supports designed in CAD.</li>
+<li>Resin choice: thiol-ene over PEGDA, because PEGDA cure is inhibited by oxygen, which matters for a droplet curing in air.</li>
+<li>Alumina nanoparticles added to one resin to vary viscosity.</li>
+</ul></div>
+<div class="card"><h3>Manufacturing choices</h3><ul>
+<li>The printed nozzle shrank and caused an assembly problem. I redesigned it over 3 prototypes to compensate.</li>
+<li>About 24 bench parts machined by the EPFL workshop. I adapted designs they flagged for machinability, followed fabrication on site and returned out-of-spec parts.</li>
+<li>Tolerance stack-up calculated on the nozzle assembly.</li>
+</ul></div>
+<div class="card"><h3>How I validated it</h3><ul>
+<li>I set what to measure and the acceptance criteria myself, with at least ~10 repeats per condition over 6 to 7 sessions.</li>
+<li>High-speed camera, then Python image analysis (thresholding, edge detection, circle fit). Results with too much measurement uncertainty were discarded.</li>
+<li>Cure-depth model (Beer-Lambert, FTIR, UV-Vis) within 10 to 12% of measurements. When it drifted, I traced it to a lamp-to-LED change and recalibrated.</li>
+<li>Failure modes listed (nozzle clogging, badly inserted tubing) with countermeasures.</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="band proj" id="actival">
+<div class="wrap">
+<h2>2. Fixtures and patient-specific parts for a 3D-printed medical device</h2>
+<p class="meta">R&amp;D Engineer Intern, Actival (CSEM-affiliated MedTech startup), Neuchâtel, 08.2025 to 01.2026. Device details are confidential and kept general here.</p>
+<p>A patient-specific device with microfluidic channels, printed in DLP and SLA. In a team of two, I designed the parts and tools the line needed and ran the printing process.</p>
+<div class="figs">
+<div><strong>67% to 92%</strong>first-pass yield</div>
+<div><strong>~10</strong>print and post-cure parameters tuned</div>
+<div><strong>4</strong>printers, one SOP each</div>
+</div>
+<div class="cols">
+<div class="card"><h3>Design logic and materials</h3><ul>
+<li>Fixtures and inspection gauges in Fusion 360, patient-specific geometry in nTopology.</li>
+<li>Some fixtures were multi-part and interlocked with grooves so they could be assembled and cleaned.</li>
+<li>Fixture material chosen for each use. When tariffs blocked one resin, I tested more available resins to be ready to switch.</li>
+</ul></div>
+<div class="card"><h3>Design for manufacturing</h3><ul>
+<li>Reworked device designs and reviewed partners' designs so they would print and post-process more easily.</li>
+<li>Adapted parts for machinability when they went to machining.</li>
+<li>Compared 3D printing with machining on cost and lead time for the same parts.</li>
+<li>Printed my fixtures in-house and adjusted them at the workstation.</li>
+</ul></div>
+<div class="card"><h3>How I validated it</h3><ul>
+<li>Root cause of dimensional and surface defects (5 Whys, Ishikawa, Pareto), then setting changes tested as PDCA cycles.</li>
+<li>Measurement methods checked for repeatability before use. Defect catalogue with reference photos.</li>
+<li>Go/no-go check on channels, with X-ray CT from an external lab to locate blockages.</li>
+<li>Batch records logging resin lot, printer, CAD version and parameters for each lot.</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="band proj" id="chair">
+<div class="wrap">
+<h2>3. A wooden elevating chair lifting ~100 kg on CHF 500</h2>
+<p class="meta">Product development project, EPFL, 2023 to 2024, team of 4</p>
+<p>An assistive chair that lifts its user. The specification asked for a ~100 kg load on a CHF 500 budget, which drove most decisions.</p>
+<div class="cols">
+<div class="card"><h3>Design logic and materials</h3><ul>
+<li>System split into mechanics, electronics and software with defined interfaces.</li>
+<li>Load calculations for the lifting mechanism, and a clearance calculation on it.</li>
+<li>Two electric actuators sized and mounted by me. We costed the design and picked cheaper actuators to hold the budget.</li>
+<li>Motor driven by a microcontroller with a home-made infrared encoder, and a CAD enclosure for the sensors and electronics.</li>
+</ul></div>
+<div class="card"><h3>Assembly and cost choices</h3><ul>
+<li>Components and wiring chosen to make assembly and testing easier.</li>
+<li>Jigs cut on a laser cutter. I assembled and commissioned the prototype.</li>
+<li>Design and use FMEA rated on severity, occurrence and detection.</li>
+</ul></div>
+<div class="card"><h3>How I validated it</h3><ul>
+<li>Each numbered requirement traced to a test with a pass or fail result.</li>
+<li>Load test at ~100 kg passed. Classmates tried it for usability.</li>
+<li>An actuator synchronisation test failed. I traced it to wiring, fixed it and retested.</li>
+<li>Power supply tested under load and a fan added when it overheated.</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<style>
+footer{border-top:3px solid var(--ink)}
+footer p{color:var(--mute)}
+footer a{color:var(--blue);font-weight:600}
+</style>
+<footer class="band">
+<div class="wrap">
+<p>Mehdi Mekki Berrada, Lausanne. mehdi.mekkiberrada1@gmail.com, +41 78 633 84 83. <a href="https://www.linkedin.com/in/mehdi-mekki-berrada-84674b34a/">LinkedIn</a></p>
+</div>
+</footer>
+</body>
+</html>
